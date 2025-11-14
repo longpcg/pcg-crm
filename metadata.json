@@ -1,0 +1,5 @@
+{
+  "name": "PCG-CRM Quản lý Khách hàng",
+  "description": "Một ứng dụng web quản lý khách hàng và đơn hàng toàn diện, bao gồm quản lý thông tin khách hàng, tạo đơn hàng, và tổng hợp báo cáo doanh số chi tiết. Hỗ trợ phân quyền cho quản trị viên và nhân viên kinh doanh.",
+  "requestFramePermissions": []
+}
